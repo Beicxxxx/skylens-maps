@@ -87,7 +87,7 @@ export const GROUPS = {
     label: '행정구역',
     source: 'area',
     layers: ['district-fill', 'district-outline', 'district-label'],
-    defaultVisible: true,
+    defaultVisible: false,
     color: '#679c83',
   },
   bus: {
